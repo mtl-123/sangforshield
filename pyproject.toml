@@ -1,0 +1,16 @@
+[project]
+name = "sangforshield"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+# 降级到稳定版，适配绝大多数环境
+requires-python = ">=3.10"
+dependencies = []
+
+# uv 镜像源的正确配置方式
+[tool.uv]
+# 清华镜像源（推荐）
+index-url = "https://pypi.tuna.tsinghua.edu.cn/simple"
+# 可选：添加备用镜像源（防止主源失效）
+extra-index-url = ["https://mirrors.aliyun.com/pypi/simple/"]
+no-default-index = true  # true禁用官方 pypi.org 源, false启用官方 pypi.org 源 注释掉也是启用官方源地址
