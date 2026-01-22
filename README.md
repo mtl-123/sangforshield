@@ -189,3 +189,29 @@ sangfor_firewall_api/
 1. 核心开发目标是实现“应用端威胁信息→Python程序解析→深信服API拦截”的自动化闭环，覆盖暴力破解、HTTP攻击、病毒/疑似病毒三大场景；
 2. 应用端需按规范提供“威胁类型+拦截目标+原因+时长”的结构化信息，保证IP/MD5等核心标识的准确性；
 3. 程序需实现异常重试、日志审计、加密存储等非功能需求，确保稳定性和安全性。
+
+
+
+# 添加身份认证信息
+````shell
+git config --global user.name "MeiChen"
+git config --global user.email "13316899740@163.com"
+git commit --amend --reset-author
+```
+
+```shell
+…or create a new repository on the command line
+echo "# sangforshield" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M master
+git remote add origin https://github.com/mtl-123/sangforshield.git
+git push -u origin master
+```
+
+```bash
+git remote add origin https://github.com/mtl-123/sangforshield.git
+git branch -M master
+git push -u origin master
+```
